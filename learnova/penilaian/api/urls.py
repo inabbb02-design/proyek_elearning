@@ -12,8 +12,7 @@ from penilaian.api.views import (
     UjianList, UjianDetail,
     PengumumanList, PengumumanDetail,
     DiskusiList, DiskusiDetail,
-    RegisterView, LoginView,
-    RegisterView, LoginView, ChangePasswordView,
+    RegisterView, LoginView, LogoutView, ChangePasswordView,
 )
 
 urlpatterns = [
@@ -52,6 +51,8 @@ urlpatterns = [
 
     path('register/', RegisterView.as_view()),
     path('login/', LoginView.as_view()),
+    path('logout/', LogoutView.as_view(), name='logout'),
 
     path('change-password/', ChangePasswordView.as_view()),
+
 ]
